@@ -1,0 +1,63 @@
+# =============================================================================
+# TETR.IO ESP Overlay Configuration — MacBook Air M1 13-inch Retina
+# =============================================================================
+# Calibrated for the built-in display at 1440x900 logical / 2880x1800 capture
+# pixels, with Chrome showing TETR.IO in the layout from the April 28 screenshot.
+
+[capture]
+x = 0
+y = 0
+width = 2880
+height = 1800
+target_fps = 60
+
+[vision]
+# Board grid: top-left corner of cell (0,0), in Retina capture pixels.
+board_x = 1180
+board_y = 536
+cell_size = 52
+
+# Hold piece: center of the piece displayed in the HOLD box.
+hold_x = 1048
+hold_y = 661
+
+# Next queue: center of a representative cell for each preview piece.
+# 5 preview pieces, sampled near the center of the NEXT box.
+next_positions = [
+    [1878, 661],
+    [1878, 838],
+    [1878, 990],
+    [1878, 1153],
+    [1878, 1311],
+]
+
+color_tolerance = 40
+
+# Minimum fraction of non-empty board cells that must have strong (>=3/5) sample
+# agreement before trusting the board state to the AI.
+# 0.0 = always trust (not recommended), 1.0 = require all cells to agree perfectly.
+# If confidence drops below this, the ghost overlay clears and a warning appears.
+# Lower this (e.g. 0.5) if you get frequent "CHECK CALIBRATION" warnings on a
+# correctly-calibrated setup — can happen on busy boards with anti-aliasing.
+confidence_threshold = 0.7
+
+[ai]
+playstyle = "technical"   # Options: balanced, fast, aggressive, defensive, tspin, technical/b2b
+max_nodes = 90000        # More nodes = stronger but slower (default 400k)
+min_nodes = 0
+# 0 = auto (all but one logical CPU). Increase for faster suggestions, lower to reduce CPU load.
+threads = 0
+# Movement mode: "zero_g" considers SRS spin/tuck paths, "hard_drop_only" is faster but flatter.
+movement_mode = "zero_g"
+
+[overlay]
+# Native macOS overlay is currently off; the Chrome extension renders the ghost
+# from the local Cold Clear bridge instead.
+enabled = false
+# Ghost piece opacity (0-255). Lower = more transparent.
+ghost_opacity = 120
+
+[hotkeys]
+# F9 = Start/Stop (0x78), F10 = Pause/Resume (0x79)
+vk_toggle = 0x78
+vk_pause = 0x79

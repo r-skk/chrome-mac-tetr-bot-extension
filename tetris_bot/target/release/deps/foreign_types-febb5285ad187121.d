@@ -1,0 +1,7 @@
+/Users/zerui/Tetr_bot/tetris_bot/target/release/deps/foreign_types-febb5285ad187121.d: /Users/zerui/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-0.5.0/src/lib.rs
+
+/Users/zerui/Tetr_bot/tetris_bot/target/release/deps/libforeign_types-febb5285ad187121.rlib: /Users/zerui/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-0.5.0/src/lib.rs
+
+/Users/zerui/Tetr_bot/tetris_bot/target/release/deps/libforeign_types-febb5285ad187121.rmeta: /Users/zerui/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-0.5.0/src/lib.rs
+
+/Users/zerui/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/foreign-types-0.5.0/src/lib.rs:

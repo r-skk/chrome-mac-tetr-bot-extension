@@ -1,0 +1,6 @@
+/target
+*.exe
+*.pdb
+*.png
+.claude/
+/recordings/
